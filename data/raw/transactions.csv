@@ -1,0 +1,679 @@
+transaction_id,account_id,category_id,transaction_date,amount,transaction_type,description
+1,1,1,2024-01-01,6245.71,Credit,Monthly Salary
+2,4,11,2024-01-01,-50.58,Debit,Pharmacy
+3,1,9,2024-01-02,-40.02,Debit,Streaming / Movies
+4,1,4,2024-01-03,-1850.0,Debit,Apartment Rent
+5,4,8,2024-01-03,-46.11,Debit,Ride Share / Fuel
+6,1,8,2024-01-04,-30.31,Debit,Ride Share / Fuel
+7,1,6,2024-01-05,-154.0,Debit,Electricity & Internet
+8,1,10,2024-01-07,-210.0,Debit,Health & Auto Insurance
+9,4,5,2024-01-07,-42.49,Debit,Grocery Store
+10,4,11,2024-01-07,-42.52,Debit,Pharmacy
+11,1,13,2024-01-10,-641.08,Debit,Transfer to Savings
+12,4,7,2024-01-10,-56.71,Debit,Restaurant
+13,2,13,2024-01-10,641.08,Credit,Transfer from Checking
+14,4,9,2024-01-11,-43.73,Debit,Streaming / Movies
+15,4,11,2024-01-11,-94.96,Debit,Pharmacy
+16,3,14,2024-01-12,409.79,Credit,Brokerage Contribution
+17,4,11,2024-01-13,-83.73,Debit,Pharmacy
+18,1,7,2024-01-15,-59.0,Debit,Restaurant
+19,4,7,2024-01-16,-60.44,Debit,Restaurant
+20,4,12,2024-01-19,-60.14,Debit,Online Shopping
+21,1,13,2024-01-20,-464.24,Debit,Credit Card Payment
+22,1,5,2024-01-22,-75.73,Debit,Grocery Store
+23,4,9,2024-01-23,-59.92,Debit,Streaming / Movies
+24,1,5,2024-01-23,-81.41,Debit,Grocery Store
+25,1,9,2024-01-23,-44.65,Debit,Streaming / Movies
+26,1,8,2024-01-25,-47.3,Debit,Ride Share / Fuel
+27,4,9,2024-01-28,-48.04,Debit,Streaming / Movies
+28,4,7,2024-01-28,-65.32,Debit,Restaurant
+29,2,2,2024-01-28,46.69,Credit,Savings Interest
+30,1,1,2024-02-01,6303.57,Credit,Monthly Salary
+31,4,9,2024-02-02,-98.93,Debit,Streaming / Movies
+32,4,12,2024-02-03,-44.65,Debit,Online Shopping
+33,1,4,2024-02-03,-1850.0,Debit,Apartment Rent
+34,1,7,2024-02-05,-37.38,Debit,Restaurant
+35,4,9,2024-02-05,-65.71,Debit,Streaming / Movies
+36,1,6,2024-02-05,-169.32,Debit,Electricity & Internet
+37,1,5,2024-02-06,-27.4,Debit,Grocery Store
+38,4,5,2024-02-06,-86.71,Debit,Grocery Store
+39,1,10,2024-02-07,-210.0,Debit,Health & Auto Insurance
+40,4,12,2024-02-08,-90.65,Debit,Online Shopping
+41,4,11,2024-02-09,-68.38,Debit,Pharmacy
+42,1,13,2024-02-10,-593.84,Debit,Transfer to Savings
+43,2,13,2024-02-10,593.84,Credit,Transfer from Checking
+44,3,14,2024-02-12,738.13,Credit,Brokerage Contribution
+45,4,8,2024-02-13,-20.67,Debit,Ride Share / Fuel
+46,4,5,2024-02-14,-34.09,Debit,Grocery Store
+47,4,5,2024-02-17,-26.76,Debit,Grocery Store
+48,1,9,2024-02-19,-55.48,Debit,Streaming / Movies
+49,1,13,2024-02-20,-491.44,Debit,Credit Card Payment
+50,1,7,2024-02-20,-52.82,Debit,Restaurant
+51,1,5,2024-02-22,-40.3,Debit,Grocery Store
+52,2,2,2024-02-25,45.36,Credit,Savings Interest
+53,1,7,2024-02-27,-21.19,Debit,Restaurant
+54,4,7,2024-02-27,-53.04,Debit,Restaurant
+55,1,12,2024-02-28,-31.45,Debit,Online Shopping
+56,1,1,2024-03-01,6051.57,Credit,Monthly Salary
+57,4,5,2024-03-01,-109.82,Debit,Grocery Store
+58,1,4,2024-03-03,-1850.0,Debit,Apartment Rent
+59,1,5,2024-03-04,-120.34,Debit,Grocery Store
+60,1,5,2024-03-04,-103.0,Debit,Grocery Store
+61,1,12,2024-03-05,-114.21,Debit,Online Shopping
+62,1,6,2024-03-05,-126.7,Debit,Electricity & Internet
+63,1,5,2024-03-07,-110.97,Debit,Grocery Store
+64,1,10,2024-03-07,-210.0,Debit,Health & Auto Insurance
+65,1,5,2024-03-08,-81.73,Debit,Grocery Store
+66,4,9,2024-03-10,-79.34,Debit,Streaming / Movies
+67,1,13,2024-03-10,-378.06,Debit,Transfer to Savings
+68,2,13,2024-03-10,378.06,Credit,Transfer from Checking
+69,4,5,2024-03-11,-69.08,Debit,Grocery Store
+70,3,14,2024-03-12,716.93,Credit,Brokerage Contribution
+71,4,5,2024-03-15,-53.17,Debit,Grocery Store
+72,3,3,2024-03-15,101.64,Credit,Dividend Payout
+73,1,11,2024-03-16,-51.11,Debit,Pharmacy
+74,1,5,2024-03-18,-63.94,Debit,Grocery Store
+75,1,9,2024-03-19,-59.03,Debit,Streaming / Movies
+76,4,5,2024-03-19,-52.02,Debit,Grocery Store
+77,1,13,2024-03-20,-449.49,Debit,Credit Card Payment
+78,1,8,2024-03-24,-11.55,Debit,Ride Share / Fuel
+79,4,12,2024-03-25,-78.0,Debit,Online Shopping
+80,2,2,2024-03-28,45.6,Credit,Savings Interest
+81,1,7,2024-04-01,-78.78,Debit,Restaurant
+82,1,1,2024-04-01,6175.48,Credit,Monthly Salary
+83,1,4,2024-04-03,-1850.0,Debit,Apartment Rent
+84,1,5,2024-04-04,-60.77,Debit,Grocery Store
+85,1,7,2024-04-04,-54.69,Debit,Restaurant
+86,1,6,2024-04-05,-188.44,Debit,Electricity & Internet
+87,4,5,2024-04-05,-71.04,Debit,Grocery Store
+88,4,5,2024-04-05,-85.21,Debit,Grocery Store
+89,1,10,2024-04-07,-210.0,Debit,Health & Auto Insurance
+90,4,11,2024-04-07,-172.96,Debit,Pharmacy
+91,1,5,2024-04-09,-43.08,Debit,Grocery Store
+92,1,13,2024-04-10,-513.59,Debit,Transfer to Savings
+93,2,13,2024-04-10,513.59,Credit,Transfer from Checking
+94,4,8,2024-04-11,-59.2,Debit,Ride Share / Fuel
+95,3,14,2024-04-12,928.79,Credit,Brokerage Contribution
+96,1,5,2024-04-15,-56.31,Debit,Grocery Store
+97,1,7,2024-04-15,-21.83,Debit,Restaurant
+98,4,5,2024-04-17,-29.25,Debit,Grocery Store
+99,1,7,2024-04-17,-43.3,Debit,Restaurant
+100,1,5,2024-04-19,-46.04,Debit,Grocery Store
+101,1,13,2024-04-20,-497.15,Debit,Credit Card Payment
+102,4,11,2024-04-22,-63.06,Debit,Pharmacy
+103,4,9,2024-04-24,-44.35,Debit,Streaming / Movies
+104,4,8,2024-04-26,-19.82,Debit,Ride Share / Fuel
+105,1,5,2024-04-27,-59.18,Debit,Grocery Store
+106,2,2,2024-04-28,48.17,Credit,Savings Interest
+107,1,11,2024-04-28,-33.17,Debit,Pharmacy
+108,1,1,2024-05-01,6351.91,Credit,Monthly Salary
+109,1,4,2024-05-03,-1850.0,Debit,Apartment Rent
+110,1,9,2024-05-04,-71.08,Debit,Streaming / Movies
+111,1,6,2024-05-05,-183.89,Debit,Electricity & Internet
+112,1,10,2024-05-07,-210.0,Debit,Health & Auto Insurance
+113,1,13,2024-05-10,-507.97,Debit,Transfer to Savings
+114,2,13,2024-05-10,507.97,Credit,Transfer from Checking
+115,4,5,2024-05-10,-87.46,Debit,Grocery Store
+116,4,7,2024-05-11,-26.05,Debit,Restaurant
+117,4,5,2024-05-11,-19.33,Debit,Grocery Store
+118,1,5,2024-05-12,-19.64,Debit,Grocery Store
+119,3,14,2024-05-12,800.02,Credit,Brokerage Contribution
+120,1,8,2024-05-12,-19.43,Debit,Ride Share / Fuel
+121,1,9,2024-05-15,-29.08,Debit,Streaming / Movies
+122,4,11,2024-05-16,-82.13,Debit,Pharmacy
+123,1,5,2024-05-17,-95.04,Debit,Grocery Store
+124,4,9,2024-05-18,-48.57,Debit,Streaming / Movies
+125,1,8,2024-05-18,-37.14,Debit,Ride Share / Fuel
+126,4,12,2024-05-19,-118.5,Debit,Online Shopping
+127,1,7,2024-05-20,-46.3,Debit,Restaurant
+128,1,13,2024-05-20,-611.62,Debit,Credit Card Payment
+129,1,5,2024-05-21,-47.55,Debit,Grocery Store
+130,4,7,2024-05-22,-48.18,Debit,Restaurant
+131,4,5,2024-05-24,-62.47,Debit,Grocery Store
+132,1,12,2024-05-26,-38.91,Debit,Online Shopping
+133,1,8,2024-05-26,-59.42,Debit,Ride Share / Fuel
+134,4,11,2024-05-26,-117.48,Debit,Pharmacy
+135,1,9,2024-05-27,-39.62,Debit,Streaming / Movies
+136,4,8,2024-05-27,-24.32,Debit,Ride Share / Fuel
+137,1,5,2024-05-27,-51.52,Debit,Grocery Store
+138,2,2,2024-05-28,45.79,Credit,Savings Interest
+139,1,1,2024-06-01,5890.51,Credit,Monthly Salary
+140,4,5,2024-06-01,-23.37,Debit,Grocery Store
+141,4,11,2024-06-02,-84.42,Debit,Pharmacy
+142,1,4,2024-06-03,-1850.0,Debit,Apartment Rent
+143,4,12,2024-06-03,-84.84,Debit,Online Shopping
+144,1,12,2024-06-04,-100.5,Debit,Online Shopping
+145,1,6,2024-06-05,-165.22,Debit,Electricity & Internet
+146,1,9,2024-06-05,-36.91,Debit,Streaming / Movies
+147,1,10,2024-06-07,-210.0,Debit,Health & Auto Insurance
+148,4,12,2024-06-09,-40.36,Debit,Online Shopping
+149,2,13,2024-06-10,262.76,Credit,Transfer from Checking
+150,1,13,2024-06-10,-262.76,Debit,Transfer to Savings
+151,3,14,2024-06-12,1095.19,Credit,Brokerage Contribution
+152,4,7,2024-06-15,-42.25,Debit,Restaurant
+153,3,3,2024-06-15,131.05,Credit,Dividend Payout
+154,4,7,2024-06-15,-49.97,Debit,Restaurant
+155,1,9,2024-06-16,-83.81,Debit,Streaming / Movies
+156,1,7,2024-06-16,-45.21,Debit,Restaurant
+157,1,11,2024-06-17,-58.3,Debit,Pharmacy
+158,1,13,2024-06-20,-440.19,Debit,Credit Card Payment
+159,4,12,2024-06-22,-76.56,Debit,Online Shopping
+160,4,8,2024-06-22,-31.28,Debit,Ride Share / Fuel
+161,4,5,2024-06-22,-44.99,Debit,Grocery Store
+162,4,5,2024-06-23,-31.29,Debit,Grocery Store
+163,1,9,2024-06-24,-67.19,Debit,Streaming / Movies
+164,1,5,2024-06-24,-86.33,Debit,Grocery Store
+165,4,12,2024-06-26,-71.52,Debit,Online Shopping
+166,4,7,2024-06-26,-59.65,Debit,Restaurant
+167,1,8,2024-06-27,-6.95,Debit,Ride Share / Fuel
+168,2,2,2024-06-28,46.33,Credit,Savings Interest
+169,1,1,2024-07-01,6403.04,Credit,Monthly Salary
+170,4,12,2024-07-02,-18.73,Debit,Online Shopping
+171,1,4,2024-07-03,-1850.0,Debit,Apartment Rent
+172,1,6,2024-07-05,-182.3,Debit,Electricity & Internet
+173,1,9,2024-07-06,-50.84,Debit,Streaming / Movies
+174,1,5,2024-07-06,-85.89,Debit,Grocery Store
+175,1,10,2024-07-07,-210.0,Debit,Health & Auto Insurance
+176,1,5,2024-07-07,-56.09,Debit,Grocery Store
+177,1,7,2024-07-09,-64.91,Debit,Restaurant
+178,1,13,2024-07-10,-410.84,Debit,Transfer to Savings
+179,2,13,2024-07-10,410.84,Credit,Transfer from Checking
+180,3,14,2024-07-12,503.89,Credit,Brokerage Contribution
+181,4,7,2024-07-12,-30.0,Debit,Restaurant
+182,4,5,2024-07-13,-74.07,Debit,Grocery Store
+183,4,8,2024-07-15,-20.43,Debit,Ride Share / Fuel
+184,4,5,2024-07-15,-66.8,Debit,Grocery Store
+185,4,8,2024-07-17,-28.58,Debit,Ride Share / Fuel
+186,1,8,2024-07-17,-31.02,Debit,Ride Share / Fuel
+187,1,7,2024-07-18,-51.0,Debit,Restaurant
+188,1,7,2024-07-20,-38.89,Debit,Restaurant
+189,1,13,2024-07-20,-335.81,Debit,Credit Card Payment
+190,4,5,2024-07-22,-37.19,Debit,Grocery Store
+191,1,9,2024-07-27,-47.71,Debit,Streaming / Movies
+192,2,2,2024-07-28,43.12,Credit,Savings Interest
+193,1,1,2024-08-01,6200.95,Credit,Monthly Salary
+194,1,4,2024-08-03,-1850.0,Debit,Apartment Rent
+195,4,5,2024-08-04,-68.42,Debit,Grocery Store
+196,1,12,2024-08-05,-42.84,Debit,Online Shopping
+197,4,5,2024-08-05,-24.29,Debit,Grocery Store
+198,1,6,2024-08-05,-244.94,Debit,Electricity & Internet
+199,1,10,2024-08-07,-210.0,Debit,Health & Auto Insurance
+200,4,5,2024-08-07,-25.93,Debit,Grocery Store
+201,4,11,2024-08-09,-32.16,Debit,Pharmacy
+202,1,13,2024-08-10,-714.98,Debit,Transfer to Savings
+203,2,13,2024-08-10,714.98,Credit,Transfer from Checking
+204,3,14,2024-08-12,818.3,Credit,Brokerage Contribution
+205,1,8,2024-08-14,-25.36,Debit,Ride Share / Fuel
+206,1,7,2024-08-15,-56.98,Debit,Restaurant
+207,1,12,2024-08-17,-137.77,Debit,Online Shopping
+208,4,12,2024-08-19,-109.31,Debit,Online Shopping
+209,4,8,2024-08-20,-33.79,Debit,Ride Share / Fuel
+210,1,13,2024-08-20,-281.35,Debit,Credit Card Payment
+211,4,5,2024-08-21,-17.38,Debit,Grocery Store
+212,4,7,2024-08-22,-16.9,Debit,Restaurant
+213,4,5,2024-08-24,-57.56,Debit,Grocery Store
+214,1,7,2024-08-26,-41.93,Debit,Restaurant
+215,1,7,2024-08-26,-28.06,Debit,Restaurant
+216,2,2,2024-08-28,45.5,Credit,Savings Interest
+217,4,7,2024-08-28,-1.9,Debit,Restaurant
+218,1,1,2024-09-01,6076.07,Credit,Monthly Salary
+219,1,9,2024-09-02,-64.82,Debit,Streaming / Movies
+220,4,12,2024-09-03,-91.36,Debit,Online Shopping
+221,1,4,2024-09-03,-1850.0,Debit,Apartment Rent
+222,1,12,2024-09-04,-76.97,Debit,Online Shopping
+223,1,6,2024-09-05,-186.19,Debit,Electricity & Internet
+224,1,10,2024-09-07,-210.0,Debit,Health & Auto Insurance
+225,1,5,2024-09-09,-41.61,Debit,Grocery Store
+226,1,13,2024-09-10,-461.99,Debit,Transfer to Savings
+227,2,13,2024-09-10,461.99,Credit,Transfer from Checking
+228,4,7,2024-09-12,-18.93,Debit,Restaurant
+229,3,14,2024-09-12,768.16,Credit,Brokerage Contribution
+230,1,9,2024-09-13,-70.72,Debit,Streaming / Movies
+231,1,7,2024-09-13,-31.44,Debit,Restaurant
+232,1,5,2024-09-15,-51.46,Debit,Grocery Store
+233,3,3,2024-09-15,126.1,Credit,Dividend Payout
+234,1,7,2024-09-16,-50.34,Debit,Restaurant
+235,4,12,2024-09-18,-48.57,Debit,Online Shopping
+236,1,5,2024-09-18,-60.85,Debit,Grocery Store
+237,1,12,2024-09-18,-2.52,Debit,Online Shopping
+238,1,9,2024-09-19,-41.19,Debit,Streaming / Movies
+239,1,13,2024-09-20,-321.74,Debit,Credit Card Payment
+240,1,7,2024-09-21,-56.93,Debit,Restaurant
+241,4,7,2024-09-22,-13.05,Debit,Restaurant
+242,1,12,2024-09-23,-104.94,Debit,Online Shopping
+243,1,7,2024-09-25,-29.93,Debit,Restaurant
+244,4,7,2024-09-26,-29.0,Debit,Restaurant
+245,1,7,2024-09-27,-26.38,Debit,Restaurant
+246,4,9,2024-09-28,-45.67,Debit,Streaming / Movies
+247,2,2,2024-09-28,44.6,Credit,Savings Interest
+248,1,1,2024-10-01,6307.07,Credit,Monthly Salary
+249,4,7,2024-10-01,-33.85,Debit,Restaurant
+250,4,5,2024-10-03,-36.3,Debit,Grocery Store
+251,1,4,2024-10-03,-1850.0,Debit,Apartment Rent
+252,1,6,2024-10-05,-186.04,Debit,Electricity & Internet
+253,1,8,2024-10-06,-17.21,Debit,Ride Share / Fuel
+254,1,11,2024-10-07,-92.32,Debit,Pharmacy
+255,1,10,2024-10-07,-210.0,Debit,Health & Auto Insurance
+256,2,13,2024-10-10,717.68,Credit,Transfer from Checking
+257,1,9,2024-10-10,-72.27,Debit,Streaming / Movies
+258,1,13,2024-10-10,-717.68,Debit,Transfer to Savings
+259,1,5,2024-10-11,-42.4,Debit,Grocery Store
+260,3,14,2024-10-12,711.87,Credit,Brokerage Contribution
+261,1,8,2024-10-12,-30.21,Debit,Ride Share / Fuel
+262,1,7,2024-10-13,-14.54,Debit,Restaurant
+263,1,7,2024-10-13,-57.59,Debit,Restaurant
+264,1,5,2024-10-16,-77.53,Debit,Grocery Store
+265,4,12,2024-10-17,-38.83,Debit,Online Shopping
+266,4,9,2024-10-17,-72.97,Debit,Streaming / Movies
+267,1,13,2024-10-20,-399.92,Debit,Credit Card Payment
+268,4,5,2024-10-20,-56.93,Debit,Grocery Store
+269,4,7,2024-10-20,-69.53,Debit,Restaurant
+270,4,5,2024-10-21,-56.23,Debit,Grocery Store
+271,1,12,2024-10-22,-55.4,Debit,Online Shopping
+272,4,5,2024-10-24,-86.73,Debit,Grocery Store
+273,1,11,2024-10-26,-131.55,Debit,Pharmacy
+274,2,2,2024-10-28,43.62,Credit,Savings Interest
+275,4,7,2024-10-28,-37.97,Debit,Restaurant
+276,1,1,2024-11-01,6134.69,Credit,Monthly Salary
+277,4,5,2024-11-02,-39.63,Debit,Grocery Store
+278,4,7,2024-11-02,-26.45,Debit,Restaurant
+279,1,4,2024-11-03,-1850.0,Debit,Apartment Rent
+280,1,5,2024-11-03,-41.21,Debit,Grocery Store
+281,1,6,2024-11-05,-168.02,Debit,Electricity & Internet
+282,1,8,2024-11-06,-49.02,Debit,Ride Share / Fuel
+283,1,10,2024-11-07,-210.0,Debit,Health & Auto Insurance
+284,1,5,2024-11-07,-72.35,Debit,Grocery Store
+285,4,7,2024-11-08,-16.86,Debit,Restaurant
+286,4,11,2024-11-09,-70.42,Debit,Pharmacy
+287,2,13,2024-11-10,724.76,Credit,Transfer from Checking
+288,1,13,2024-11-10,-724.76,Debit,Transfer to Savings
+289,3,14,2024-11-12,708.23,Credit,Brokerage Contribution
+290,4,5,2024-11-12,-38.09,Debit,Grocery Store
+291,1,5,2024-11-13,-60.12,Debit,Grocery Store
+292,4,7,2024-11-14,-56.65,Debit,Restaurant
+293,4,9,2024-11-14,-32.51,Debit,Streaming / Movies
+294,4,5,2024-11-14,-76.64,Debit,Grocery Store
+295,1,7,2024-11-17,-18.06,Debit,Restaurant
+296,1,13,2024-11-20,-654.88,Debit,Credit Card Payment
+297,1,8,2024-11-20,-36.39,Debit,Ride Share / Fuel
+298,4,12,2024-11-21,-48.09,Debit,Online Shopping
+299,1,8,2024-11-24,-42.23,Debit,Ride Share / Fuel
+300,4,7,2024-11-27,-40.58,Debit,Restaurant
+301,4,5,2024-11-27,-85.98,Debit,Grocery Store
+302,2,2,2024-11-28,46.78,Credit,Savings Interest
+303,1,1,2024-12-01,6467.78,Credit,Monthly Salary
+304,1,7,2024-12-01,-33.69,Debit,Restaurant
+305,1,5,2024-12-02,-92.54,Debit,Grocery Store
+306,1,4,2024-12-03,-1850.0,Debit,Apartment Rent
+307,1,7,2024-12-05,-49.92,Debit,Restaurant
+308,4,7,2024-12-05,-21.55,Debit,Restaurant
+309,1,6,2024-12-05,-208.4,Debit,Electricity & Internet
+310,1,8,2024-12-06,-24.55,Debit,Ride Share / Fuel
+311,1,10,2024-12-07,-210.0,Debit,Health & Auto Insurance
+312,1,5,2024-12-08,-75.17,Debit,Grocery Store
+313,1,13,2024-12-10,-628.25,Debit,Transfer to Savings
+314,2,13,2024-12-10,628.25,Credit,Transfer from Checking
+315,3,14,2024-12-12,927.93,Credit,Brokerage Contribution
+316,4,5,2024-12-12,-18.63,Debit,Grocery Store
+317,3,3,2024-12-15,133.28,Credit,Dividend Payout
+318,4,5,2024-12-15,-84.24,Debit,Grocery Store
+319,4,5,2024-12-16,-88.25,Debit,Grocery Store
+320,1,5,2024-12-17,-43.03,Debit,Grocery Store
+321,4,9,2024-12-19,-27.63,Debit,Streaming / Movies
+322,1,5,2024-12-19,-108.73,Debit,Grocery Store
+323,1,13,2024-12-20,-401.88,Debit,Credit Card Payment
+324,1,7,2024-12-21,-49.59,Debit,Restaurant
+325,4,5,2024-12-22,-36.57,Debit,Grocery Store
+326,1,7,2024-12-22,-68.17,Debit,Restaurant
+327,1,7,2024-12-27,-34.6,Debit,Restaurant
+328,1,12,2024-12-28,-71.24,Debit,Online Shopping
+329,2,2,2024-12-28,42.93,Credit,Savings Interest
+330,1,1,2025-01-01,6415.67,Credit,Monthly Salary
+331,1,4,2025-01-03,-1850.0,Debit,Apartment Rent
+332,4,7,2025-01-04,-57.0,Debit,Restaurant
+333,1,6,2025-01-05,-150.95,Debit,Electricity & Internet
+334,1,10,2025-01-07,-210.0,Debit,Health & Auto Insurance
+335,1,5,2025-01-07,-59.25,Debit,Grocery Store
+336,1,11,2025-01-08,-87.22,Debit,Pharmacy
+337,4,12,2025-01-08,-71.76,Debit,Online Shopping
+338,1,13,2025-01-10,-220.72,Debit,Transfer to Savings
+339,2,13,2025-01-10,220.72,Credit,Transfer from Checking
+340,4,12,2025-01-10,-39.39,Debit,Online Shopping
+341,1,7,2025-01-11,-51.58,Debit,Restaurant
+342,1,8,2025-01-11,-48.57,Debit,Ride Share / Fuel
+343,3,14,2025-01-12,805.82,Credit,Brokerage Contribution
+344,1,7,2025-01-12,-66.86,Debit,Restaurant
+345,4,7,2025-01-12,-61.35,Debit,Restaurant
+346,4,7,2025-01-13,-50.02,Debit,Restaurant
+347,4,5,2025-01-14,-67.18,Debit,Grocery Store
+348,4,8,2025-01-15,-41.7,Debit,Ride Share / Fuel
+349,4,9,2025-01-15,-89.35,Debit,Streaming / Movies
+350,1,5,2025-01-18,-56.89,Debit,Grocery Store
+351,4,12,2025-01-20,-44.96,Debit,Online Shopping
+352,1,13,2025-01-20,-488.97,Debit,Credit Card Payment
+353,4,11,2025-01-21,-62.15,Debit,Pharmacy
+354,1,7,2025-01-22,-51.06,Debit,Restaurant
+355,1,5,2025-01-22,-30.1,Debit,Grocery Store
+356,4,5,2025-01-25,-112.77,Debit,Grocery Store
+357,4,7,2025-01-27,-37.24,Debit,Restaurant
+358,1,12,2025-01-28,-119.1,Debit,Online Shopping
+359,2,2,2025-01-28,40.24,Credit,Savings Interest
+360,1,1,2025-02-01,6215.38,Credit,Monthly Salary
+361,4,12,2025-02-01,-83.74,Debit,Online Shopping
+362,4,5,2025-02-03,-75.32,Debit,Grocery Store
+363,1,4,2025-02-03,-1850.0,Debit,Apartment Rent
+364,4,12,2025-02-04,-32.16,Debit,Online Shopping
+365,4,7,2025-02-04,-56.1,Debit,Restaurant
+366,1,6,2025-02-05,-176.31,Debit,Electricity & Internet
+367,4,5,2025-02-05,-89.45,Debit,Grocery Store
+368,4,12,2025-02-05,-86.51,Debit,Online Shopping
+369,4,9,2025-02-05,-51.34,Debit,Streaming / Movies
+370,1,10,2025-02-07,-210.0,Debit,Health & Auto Insurance
+371,1,5,2025-02-09,-42.46,Debit,Grocery Store
+372,4,7,2025-02-10,-38.6,Debit,Restaurant
+373,2,13,2025-02-10,406.67,Credit,Transfer from Checking
+374,1,13,2025-02-10,-406.67,Debit,Transfer to Savings
+375,4,9,2025-02-10,-63.98,Debit,Streaming / Movies
+376,4,8,2025-02-12,-31.75,Debit,Ride Share / Fuel
+377,3,14,2025-02-12,1212.06,Credit,Brokerage Contribution
+378,4,7,2025-02-13,-53.34,Debit,Restaurant
+379,4,12,2025-02-13,-62.84,Debit,Online Shopping
+380,4,12,2025-02-15,-66.93,Debit,Online Shopping
+381,4,5,2025-02-16,-76.66,Debit,Grocery Store
+382,1,13,2025-02-20,-472.95,Debit,Credit Card Payment
+383,4,7,2025-02-20,-54.53,Debit,Restaurant
+384,1,9,2025-02-21,-45.93,Debit,Streaming / Movies
+385,1,12,2025-02-21,-71.96,Debit,Online Shopping
+386,4,5,2025-02-23,-77.42,Debit,Grocery Store
+387,1,7,2025-02-23,-39.91,Debit,Restaurant
+388,1,5,2025-02-25,-95.1,Debit,Grocery Store
+389,2,2,2025-02-25,48.57,Credit,Savings Interest
+390,1,5,2025-02-27,-52.42,Debit,Grocery Store
+391,1,12,2025-03-01,-64.29,Debit,Online Shopping
+392,1,1,2025-03-01,6310.34,Credit,Monthly Salary
+393,4,8,2025-03-02,-51.63,Debit,Ride Share / Fuel
+394,1,4,2025-03-03,-1850.0,Debit,Apartment Rent
+395,1,6,2025-03-05,-189.36,Debit,Electricity & Internet
+396,4,12,2025-03-06,-8.95,Debit,Online Shopping
+397,1,10,2025-03-07,-210.0,Debit,Health & Auto Insurance
+398,4,9,2025-03-09,-65.67,Debit,Streaming / Movies
+399,1,7,2025-03-09,-71.17,Debit,Restaurant
+400,1,5,2025-03-10,-73.85,Debit,Grocery Store
+401,1,13,2025-03-10,-289.36,Debit,Transfer to Savings
+402,2,13,2025-03-10,289.36,Credit,Transfer from Checking
+403,1,9,2025-03-12,-62.76,Debit,Streaming / Movies
+404,4,7,2025-03-12,-47.35,Debit,Restaurant
+405,4,8,2025-03-12,-29.2,Debit,Ride Share / Fuel
+406,3,14,2025-03-12,866.21,Credit,Brokerage Contribution
+407,4,7,2025-03-13,-31.28,Debit,Restaurant
+408,3,3,2025-03-15,110.92,Credit,Dividend Payout
+409,4,11,2025-03-16,-78.07,Debit,Pharmacy
+410,1,11,2025-03-18,-49.45,Debit,Pharmacy
+411,1,12,2025-03-18,-85.19,Debit,Online Shopping
+412,1,8,2025-03-18,-36.66,Debit,Ride Share / Fuel
+413,1,5,2025-03-19,-81.11,Debit,Grocery Store
+414,1,5,2025-03-19,-51.98,Debit,Grocery Store
+415,4,7,2025-03-19,-71.63,Debit,Restaurant
+416,1,13,2025-03-20,-495.5,Debit,Credit Card Payment
+417,4,7,2025-03-21,-20.21,Debit,Restaurant
+418,4,8,2025-03-21,-40.3,Debit,Ride Share / Fuel
+419,1,12,2025-03-21,-87.25,Debit,Online Shopping
+420,4,5,2025-03-26,-66.36,Debit,Grocery Store
+421,1,11,2025-03-27,-62.15,Debit,Pharmacy
+422,2,2,2025-03-28,46.42,Credit,Savings Interest
+423,1,1,2025-04-01,6416.77,Credit,Monthly Salary
+424,4,12,2025-04-01,-68.12,Debit,Online Shopping
+425,4,5,2025-04-03,-58.87,Debit,Grocery Store
+426,1,4,2025-04-03,-1850.0,Debit,Apartment Rent
+427,4,12,2025-04-04,-58.57,Debit,Online Shopping
+428,1,7,2025-04-05,-59.31,Debit,Restaurant
+429,1,6,2025-04-05,-178.07,Debit,Electricity & Internet
+430,1,7,2025-04-05,-55.77,Debit,Restaurant
+431,1,8,2025-04-06,-26.79,Debit,Ride Share / Fuel
+432,1,10,2025-04-07,-210.0,Debit,Health & Auto Insurance
+433,4,12,2025-04-09,-76.35,Debit,Online Shopping
+434,1,13,2025-04-10,-332.81,Debit,Transfer to Savings
+435,2,13,2025-04-10,332.81,Credit,Transfer from Checking
+436,3,14,2025-04-12,754.14,Credit,Brokerage Contribution
+437,1,7,2025-04-12,-57.61,Debit,Restaurant
+438,1,11,2025-04-12,-43.13,Debit,Pharmacy
+439,4,8,2025-04-13,-59.8,Debit,Ride Share / Fuel
+440,4,5,2025-04-16,-94.48,Debit,Grocery Store
+441,1,11,2025-04-17,-71.15,Debit,Pharmacy
+442,1,13,2025-04-20,-425.61,Debit,Credit Card Payment
+443,4,8,2025-04-25,-21.16,Debit,Ride Share / Fuel
+444,4,5,2025-04-27,-76.25,Debit,Grocery Store
+445,1,11,2025-04-27,-106.89,Debit,Pharmacy
+446,4,9,2025-04-28,-76.42,Debit,Streaming / Movies
+447,2,2,2025-04-28,44.56,Credit,Savings Interest
+448,1,1,2025-05-01,5885.38,Credit,Monthly Salary
+449,1,11,2025-05-03,-85.89,Debit,Pharmacy
+450,1,4,2025-05-03,-1850.0,Debit,Apartment Rent
+451,4,7,2025-05-05,-40.38,Debit,Restaurant
+452,1,6,2025-05-05,-157.64,Debit,Electricity & Internet
+453,1,10,2025-05-07,-210.0,Debit,Health & Auto Insurance
+454,1,9,2025-05-07,-33.33,Debit,Streaming / Movies
+455,1,7,2025-05-08,-16.2,Debit,Restaurant
+456,1,13,2025-05-10,-397.12,Debit,Transfer to Savings
+457,2,13,2025-05-10,397.12,Credit,Transfer from Checking
+458,4,11,2025-05-11,-66.82,Debit,Pharmacy
+459,3,14,2025-05-12,1076.34,Credit,Brokerage Contribution
+460,1,9,2025-05-12,-56.36,Debit,Streaming / Movies
+461,4,7,2025-05-13,-30.6,Debit,Restaurant
+462,1,5,2025-05-14,-33.07,Debit,Grocery Store
+463,4,7,2025-05-16,-75.94,Debit,Restaurant
+464,1,5,2025-05-16,-29.21,Debit,Grocery Store
+465,4,5,2025-05-17,-37.48,Debit,Grocery Store
+466,4,5,2025-05-18,-55.56,Debit,Grocery Store
+467,1,11,2025-05-19,-127.13,Debit,Pharmacy
+468,1,13,2025-05-20,-401.38,Debit,Credit Card Payment
+469,4,8,2025-05-20,-8.29,Debit,Ride Share / Fuel
+470,4,5,2025-05-22,-55.01,Debit,Grocery Store
+471,1,5,2025-05-22,-50.88,Debit,Grocery Store
+472,1,7,2025-05-22,-51.59,Debit,Restaurant
+473,4,8,2025-05-22,-33.03,Debit,Ride Share / Fuel
+474,2,2,2025-05-28,44.41,Credit,Savings Interest
+475,4,5,2025-05-28,-83.14,Debit,Grocery Store
+476,1,1,2025-06-01,6263.03,Credit,Monthly Salary
+477,4,12,2025-06-01,-4.25,Debit,Online Shopping
+478,1,4,2025-06-03,-1850.0,Debit,Apartment Rent
+479,4,7,2025-06-03,-35.44,Debit,Restaurant
+480,1,6,2025-06-05,-177.44,Debit,Electricity & Internet
+481,1,10,2025-06-07,-210.0,Debit,Health & Auto Insurance
+482,4,7,2025-06-09,-46.56,Debit,Restaurant
+483,4,7,2025-06-09,-31.94,Debit,Restaurant
+484,2,13,2025-06-10,398.87,Credit,Transfer from Checking
+485,1,13,2025-06-10,-398.87,Debit,Transfer to Savings
+486,4,5,2025-06-11,-88.06,Debit,Grocery Store
+487,4,8,2025-06-11,-9.69,Debit,Ride Share / Fuel
+488,3,14,2025-06-12,657.53,Credit,Brokerage Contribution
+489,1,7,2025-06-14,-55.07,Debit,Restaurant
+490,3,3,2025-06-15,93.61,Credit,Dividend Payout
+491,4,5,2025-06-15,-67.53,Debit,Grocery Store
+492,4,7,2025-06-19,-44.31,Debit,Restaurant
+493,1,13,2025-06-20,-612.01,Debit,Credit Card Payment
+494,4,8,2025-06-21,-34.31,Debit,Ride Share / Fuel
+495,4,12,2025-06-22,-44.77,Debit,Online Shopping
+496,4,5,2025-06-26,-102.68,Debit,Grocery Store
+497,1,7,2025-06-26,-62.41,Debit,Restaurant
+498,4,12,2025-06-26,-70.65,Debit,Online Shopping
+499,4,5,2025-06-27,-35.81,Debit,Grocery Store
+500,1,11,2025-06-27,-121.3,Debit,Pharmacy
+501,4,5,2025-06-27,-6.51,Debit,Grocery Store
+502,4,8,2025-06-28,-35.37,Debit,Ride Share / Fuel
+503,1,11,2025-06-28,-100.81,Debit,Pharmacy
+504,2,2,2025-06-28,43.54,Credit,Savings Interest
+505,1,5,2025-06-28,-98.2,Debit,Grocery Store
+506,1,1,2025-07-01,6254.55,Credit,Monthly Salary
+507,1,11,2025-07-01,-144.11,Debit,Pharmacy
+508,1,12,2025-07-02,-62.92,Debit,Online Shopping
+509,1,4,2025-07-03,-1850.0,Debit,Apartment Rent
+510,1,8,2025-07-05,-46.84,Debit,Ride Share / Fuel
+511,1,6,2025-07-05,-174.55,Debit,Electricity & Internet
+512,1,7,2025-07-06,-0.83,Debit,Restaurant
+513,1,7,2025-07-07,-0.35,Debit,Restaurant
+514,1,10,2025-07-07,-210.0,Debit,Health & Auto Insurance
+515,1,13,2025-07-10,-200.0,Debit,Transfer to Savings
+516,2,13,2025-07-10,200.0,Credit,Transfer from Checking
+517,3,14,2025-07-12,397.18,Credit,Brokerage Contribution
+518,4,5,2025-07-13,-84.29,Debit,Grocery Store
+519,1,8,2025-07-13,-34.69,Debit,Ride Share / Fuel
+520,4,7,2025-07-13,-49.51,Debit,Restaurant
+521,4,8,2025-07-15,-51.67,Debit,Ride Share / Fuel
+522,1,5,2025-07-15,-72.02,Debit,Grocery Store
+523,4,7,2025-07-16,-5.0,Debit,Restaurant
+524,4,5,2025-07-17,-72.62,Debit,Grocery Store
+525,1,5,2025-07-18,-51.31,Debit,Grocery Store
+526,4,12,2025-07-19,-49.5,Debit,Online Shopping
+527,4,5,2025-07-19,-54.74,Debit,Grocery Store
+528,1,13,2025-07-20,-320.81,Debit,Credit Card Payment
+529,4,7,2025-07-23,-78.05,Debit,Restaurant
+530,1,11,2025-07-24,-49.11,Debit,Pharmacy
+531,4,11,2025-07-25,-54.47,Debit,Pharmacy
+532,4,5,2025-07-25,-47.45,Debit,Grocery Store
+533,1,12,2025-07-27,-83.12,Debit,Online Shopping
+534,2,2,2025-07-28,47.69,Credit,Savings Interest
+535,1,1,2025-08-01,6252.89,Credit,Monthly Salary
+536,1,4,2025-08-03,-1850.0,Debit,Apartment Rent
+537,1,5,2025-08-05,-71.65,Debit,Grocery Store
+538,1,6,2025-08-05,-227.82,Debit,Electricity & Internet
+539,1,9,2025-08-05,-75.27,Debit,Streaming / Movies
+540,1,10,2025-08-07,-210.0,Debit,Health & Auto Insurance
+541,4,7,2025-08-08,-46.7,Debit,Restaurant
+542,4,12,2025-08-09,-59.37,Debit,Online Shopping
+543,1,12,2025-08-09,-107.2,Debit,Online Shopping
+544,2,13,2025-08-10,443.57,Credit,Transfer from Checking
+545,1,13,2025-08-10,-443.57,Debit,Transfer to Savings
+546,1,5,2025-08-11,-101.43,Debit,Grocery Store
+547,4,5,2025-08-11,-73.75,Debit,Grocery Store
+548,1,8,2025-08-11,-39.08,Debit,Ride Share / Fuel
+549,3,14,2025-08-12,698.58,Credit,Brokerage Contribution
+550,4,5,2025-08-13,-57.96,Debit,Grocery Store
+551,4,7,2025-08-14,-8.2,Debit,Restaurant
+552,1,9,2025-08-16,-73.24,Debit,Streaming / Movies
+553,4,7,2025-08-16,-38.2,Debit,Restaurant
+554,1,8,2025-08-16,-42.18,Debit,Ride Share / Fuel
+555,4,9,2025-08-16,-8.08,Debit,Streaming / Movies
+556,1,5,2025-08-17,-71.16,Debit,Grocery Store
+557,4,5,2025-08-18,-113.42,Debit,Grocery Store
+558,4,7,2025-08-19,-19.62,Debit,Restaurant
+559,4,8,2025-08-19,-52.65,Debit,Ride Share / Fuel
+560,1,13,2025-08-20,-562.08,Debit,Credit Card Payment
+561,1,12,2025-08-24,-69.32,Debit,Online Shopping
+562,4,12,2025-08-24,-54.81,Debit,Online Shopping
+563,1,12,2025-08-24,-63.92,Debit,Online Shopping
+564,4,5,2025-08-25,-122.96,Debit,Grocery Store
+565,4,5,2025-08-27,-59.69,Debit,Grocery Store
+566,2,2,2025-08-28,46.05,Credit,Savings Interest
+567,1,1,2025-09-01,6100.31,Credit,Monthly Salary
+568,1,4,2025-09-03,-1850.0,Debit,Apartment Rent
+569,1,6,2025-09-05,-189.01,Debit,Electricity & Internet
+570,1,12,2025-09-06,-79.24,Debit,Online Shopping
+571,1,10,2025-09-07,-210.0,Debit,Health & Auto Insurance
+572,1,5,2025-09-08,-76.7,Debit,Grocery Store
+573,1,8,2025-09-09,-40.0,Debit,Ride Share / Fuel
+574,1,13,2025-09-10,-715.81,Debit,Transfer to Savings
+575,2,13,2025-09-10,715.81,Credit,Transfer from Checking
+576,4,12,2025-09-10,-46.09,Debit,Online Shopping
+577,4,5,2025-09-11,-48.98,Debit,Grocery Store
+578,1,5,2025-09-11,-6.23,Debit,Grocery Store
+579,4,11,2025-09-11,-38.84,Debit,Pharmacy
+580,3,14,2025-09-12,771.19,Credit,Brokerage Contribution
+581,4,7,2025-09-13,-33.76,Debit,Restaurant
+582,4,5,2025-09-15,-19.04,Debit,Grocery Store
+583,3,3,2025-09-15,128.7,Credit,Dividend Payout
+584,1,5,2025-09-18,-119.5,Debit,Grocery Store
+585,1,13,2025-09-20,-581.2,Debit,Credit Card Payment
+586,1,9,2025-09-20,-29.7,Debit,Streaming / Movies
+587,4,5,2025-09-22,-79.25,Debit,Grocery Store
+588,4,5,2025-09-22,-29.3,Debit,Grocery Store
+589,1,5,2025-09-23,-62.26,Debit,Grocery Store
+590,4,5,2025-09-23,-59.49,Debit,Grocery Store
+591,4,8,2025-09-24,-30.05,Debit,Ride Share / Fuel
+592,1,7,2025-09-24,-42.94,Debit,Restaurant
+593,4,5,2025-09-26,-116.94,Debit,Grocery Store
+594,1,7,2025-09-26,-48.79,Debit,Restaurant
+595,2,2,2025-09-28,41.87,Credit,Savings Interest
+596,4,7,2025-09-28,-39.48,Debit,Restaurant
+597,1,1,2025-10-01,6152.72,Credit,Monthly Salary
+598,1,4,2025-10-03,-1850.0,Debit,Apartment Rent
+599,1,6,2025-10-05,-131.64,Debit,Electricity & Internet
+600,1,5,2025-10-06,-61.02,Debit,Grocery Store
+601,1,10,2025-10-07,-210.0,Debit,Health & Auto Insurance
+602,4,9,2025-10-08,-29.77,Debit,Streaming / Movies
+603,1,13,2025-10-10,-200.0,Debit,Transfer to Savings
+604,2,13,2025-10-10,200.0,Credit,Transfer from Checking
+605,4,5,2025-10-10,-69.21,Debit,Grocery Store
+606,1,5,2025-10-11,-91.75,Debit,Grocery Store
+607,3,14,2025-10-12,753.17,Credit,Brokerage Contribution
+608,1,7,2025-10-13,-62.67,Debit,Restaurant
+609,4,12,2025-10-15,-100.21,Debit,Online Shopping
+610,1,5,2025-10-16,-40.05,Debit,Grocery Store
+611,4,9,2025-10-17,-23.02,Debit,Streaming / Movies
+612,1,8,2025-10-18,-10.07,Debit,Ride Share / Fuel
+613,1,5,2025-10-18,-55.5,Debit,Grocery Store
+614,1,13,2025-10-20,-379.69,Debit,Credit Card Payment
+615,1,11,2025-10-22,-128.52,Debit,Pharmacy
+616,4,5,2025-10-23,-9.5,Debit,Grocery Store
+617,4,5,2025-10-27,-75.28,Debit,Grocery Store
+618,4,9,2025-10-27,-38.97,Debit,Streaming / Movies
+619,2,2,2025-10-28,42.15,Credit,Savings Interest
+620,4,11,2025-10-28,-67.45,Debit,Pharmacy
+621,4,7,2025-10-28,-49.27,Debit,Restaurant
+622,1,7,2025-10-28,-45.45,Debit,Restaurant
+623,1,1,2025-11-01,6182.1,Credit,Monthly Salary
+624,1,4,2025-11-03,-1850.0,Debit,Apartment Rent
+625,1,6,2025-11-05,-139.48,Debit,Electricity & Internet
+626,4,5,2025-11-05,-100.31,Debit,Grocery Store
+627,1,11,2025-11-06,-32.92,Debit,Pharmacy
+628,1,9,2025-11-06,-50.21,Debit,Streaming / Movies
+629,1,7,2025-11-07,-73.4,Debit,Restaurant
+630,1,10,2025-11-07,-210.0,Debit,Health & Auto Insurance
+631,4,12,2025-11-08,-84.9,Debit,Online Shopping
+632,1,5,2025-11-09,-61.9,Debit,Grocery Store
+633,1,13,2025-11-10,-641.41,Debit,Transfer to Savings
+634,2,13,2025-11-10,641.41,Credit,Transfer from Checking
+635,3,14,2025-11-12,603.0,Credit,Brokerage Contribution
+636,4,8,2025-11-12,-45.67,Debit,Ride Share / Fuel
+637,1,7,2025-11-13,-19.62,Debit,Restaurant
+638,4,9,2025-11-14,-63.32,Debit,Streaming / Movies
+639,4,9,2025-11-15,-44.86,Debit,Streaming / Movies
+640,1,8,2025-11-16,-34.76,Debit,Ride Share / Fuel
+641,4,5,2025-11-17,-63.89,Debit,Grocery Store
+642,4,11,2025-11-18,-55.67,Debit,Pharmacy
+643,4,12,2025-11-18,-4.36,Debit,Online Shopping
+644,1,13,2025-11-20,-432.13,Debit,Credit Card Payment
+645,4,12,2025-11-22,-20.57,Debit,Online Shopping
+646,4,5,2025-11-24,-93.02,Debit,Grocery Store
+647,4,9,2025-11-26,-79.92,Debit,Streaming / Movies
+648,2,2,2025-11-28,39.73,Credit,Savings Interest
+649,1,1,2025-12-01,6095.88,Credit,Monthly Salary
+650,1,5,2025-12-02,-61.32,Debit,Grocery Store
+651,1,4,2025-12-03,-1850.0,Debit,Apartment Rent
+652,1,6,2025-12-05,-167.33,Debit,Electricity & Internet
+653,1,10,2025-12-07,-210.0,Debit,Health & Auto Insurance
+654,4,8,2025-12-09,-24.84,Debit,Ride Share / Fuel
+655,4,5,2025-12-10,-28.66,Debit,Grocery Store
+656,1,5,2025-12-10,-19.24,Debit,Grocery Store
+657,2,13,2025-12-10,580.44,Credit,Transfer from Checking
+658,1,13,2025-12-10,-580.44,Debit,Transfer to Savings
+659,4,7,2025-12-11,-40.91,Debit,Restaurant
+660,4,8,2025-12-11,-38.32,Debit,Ride Share / Fuel
+661,1,5,2025-12-11,-60.96,Debit,Grocery Store
+662,3,14,2025-12-12,722.87,Credit,Brokerage Contribution
+663,4,8,2025-12-12,-68.24,Debit,Ride Share / Fuel
+664,1,7,2025-12-14,-56.52,Debit,Restaurant
+665,4,7,2025-12-14,-45.04,Debit,Restaurant
+666,3,3,2025-12-15,112.91,Credit,Dividend Payout
+667,1,9,2025-12-17,-19.84,Debit,Streaming / Movies
+668,4,8,2025-12-19,-51.68,Debit,Ride Share / Fuel
+669,1,5,2025-12-19,-38.34,Debit,Grocery Store
+670,1,13,2025-12-20,-642.29,Debit,Credit Card Payment
+671,4,9,2025-12-21,-58.93,Debit,Streaming / Movies
+672,4,7,2025-12-21,-49.68,Debit,Restaurant
+673,1,5,2025-12-22,-35.67,Debit,Grocery Store
+674,4,12,2025-12-23,-136.83,Debit,Online Shopping
+675,1,5,2025-12-23,-38.67,Debit,Grocery Store
+676,1,12,2025-12-24,-6.28,Debit,Online Shopping
+677,4,12,2025-12-24,-86.98,Debit,Online Shopping
+678,2,2,2025-12-28,47.86,Credit,Savings Interest

@@ -1,0 +1,15 @@
+category_id,category_name,category_group
+1,Salary,Income
+2,Interest Income,Income
+3,Dividend Income,Income
+4,Rent,Expense
+5,Groceries,Expense
+6,Utilities,Expense
+7,Dining Out,Expense
+8,Transportation,Expense
+9,Entertainment,Expense
+10,Insurance,Expense
+11,Healthcare,Expense
+12,Shopping,Expense
+13,Internal Transfer,Transfer
+14,Investment Purchase,Investment

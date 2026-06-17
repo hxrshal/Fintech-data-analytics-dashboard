@@ -1,0 +1,6 @@
+ticker,asset_name,asset_class,market_value,allocation_pct
+VOO,Vanguard S&P 500 ETF,ETF,9084.11,42.94
+AAPL,Apple Inc.,Equity,4219.86,19.95
+BTC,Bitcoin,Crypto,3333.16,15.76
+MSFT,Microsoft Corp.,Equity,2511.92,11.87
+BND,Vanguard Total Bond ETF,Bond,2005.93,9.48

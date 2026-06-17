@@ -1,0 +1,5 @@
+account_id,account_name,account_type,currency,opening_balance,created_date
+1,Primary Checking,Checking,USD,4500.0,2024-01-01
+2,High-Yield Savings,Savings,USD,12000.0,2024-01-01
+3,Brokerage Account,Brokerage,USD,25000.0,2024-01-01
+4,Rewards Credit Card,Credit Card,USD,0.0,2024-01-01
